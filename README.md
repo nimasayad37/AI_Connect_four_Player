@@ -1,9 +1,9 @@
 # AI_Connect_four_Player 🎮
 
-![Screenshot](assets/screenshot.png)  <!-- optional -->
+![Screenshot](https://github.com/nimasayad37/AI_Connect_four_Player/blob/main/image.png?raw=true)  <!-- optional -->
 
 ## 📝 Description
-This project implements **Connect Four** with multiple AI algorithms.  
+This project implements the game **Connect Four** with multiple AI algorithms.  
 Players can compete against AI or against another human.  
 
 Implemented AI algorithms:
@@ -22,9 +22,17 @@ You can also set the **depth** for each AI to control difficulty.
 - Visualization of the game board  
 
 ---
+Files:
+  engine.py: The algorithms minimax, alpha-beta-pruning and expectimax are implemented in this file.
+  game.py: The logic and rules of the game are implemented in this file.
+  gui.py: Includes the graphic render of the game.
+  utils.py: includes the function 'evaluate_board' that the algorithms use to evaluate the board in real time and in different depths in order decide their next move.
+  main.py: The main file.
+
+---
 
 ## 🛠️ Tech Stack
-- Python 3.x  
+- Python 3.12  
 - Libraries: `numpy`, `pygame`  
 
 ---
@@ -32,5 +40,4 @@ You can also set the **depth** for each AI to control difficulty.
 ## 📦 Installation
 ```bash
 git clone https://github.com/yourusername/connect-four-ai.git
-cd connect-four-ai
 pip install -r requirements.txt
