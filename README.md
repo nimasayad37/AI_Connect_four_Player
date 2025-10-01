@@ -22,12 +22,12 @@ You can also set the **depth** for each AI to control difficulty.
 - Visualization of the game board  
 
 ---
-Files:
-  engine.py: The algorithms minimax, alpha-beta-pruning and expectimax are implemented in this file.
-  game.py: The logic and rules of the game are implemented in this file.
-  gui.py: Includes the graphic render of the game.
-  utils.py: includes the function 'evaluate_board' that the algorithms use to evaluate the board in real time and in different depths in order decide their next move.
-  main.py: The main file.
+- Files:
+  - engine.py: The algorithms minimax, alpha-beta-pruning and expectimax are implemented in this file.
+  - game.py: The logic and rules of the game are implemented in this file.
+  - gui.py: Includes the graphic render of the game.
+  - utils.py: includes the function 'evaluate_board' that the algorithms use to evaluate the board in real time and in different depths in order decide their next move.
+  - main.py: The main file.
 
 ---
 
