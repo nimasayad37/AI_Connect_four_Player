@@ -26,8 +26,9 @@ You can also set the **depth** for each AI to control difficulty.
   - engine.py: The algorithms minimax, alpha-beta-pruning and expectimax are implemented in this file.
   - game.py: The logic and rules of the game are implemented in this file.
   - gui.py: Includes the graphic render of the game.
-  - utils.py: includes the function 'evaluate_board' that the algorithms use to evaluate the board in real time and in different depths in order decide their next move.
+  - utils.py: Includes the function 'evaluate_board' that the algorithms use to evaluate the board in real time and in different depths in order decide their next move.
   - main.py: The main file.
+  - gozaresh_ai_3.pdf: An essay on the project as a whole and the results reached during it.
 
 ---
 
